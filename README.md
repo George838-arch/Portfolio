@@ -31,7 +31,8 @@ This portfolio presents my experience building real-world mobile applications, i
 * Neural network background animation
 * Project showcase
 * Experience & internship section
-* CV and internship certificate
+* CV and internship certificate (`cv.pdf`, `certificate.pdf` / `certificate.jpg`)
+* Crocky project showcase (`crocky-logo.jpg`)
 * WhatsApp contact form
 
 ## 📂 Featured Projects
@@ -51,6 +52,15 @@ Features include:
 * Arabic / English localization
 * Dark / Light mode
 * REST API integration
+
+### Crocky — Clothing & General Store App
+
+Graduation-project e-commerce Flutter app backed by Supabase: catalog, categories,
+search, product details, cart, addresses, checkout (cash on delivery), orders and
+profile. No mock catalog — live data from Supabase, errors surface instead of sample data.
+
+* Repository: <https://github.com/George838-arch/Graduation_project_instant>
+* Verified with `flutter analyze` (0 issues) and widget tests
 
 ### BMI Calculator
 

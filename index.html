@@ -362,8 +362,13 @@
                     </div>
                 </div>
 
-                <p class="text-textMuted text-lg leading-relaxed mb-8" data-i18n="elmalkey_desc_full">
+                <p class="text-textMuted text-lg leading-relaxed mb-4" data-i18n="elmalkey_desc_full">
                     Full customer ordering flow: auth, OTP, menu, cart, checkout (cash/visa), order history, profile, Arabic/English localization, dark/light mode. Built as part of a real Flutter team, integrating live backend APIs.
+                </p>
+                <p class="mb-8 text-sm">
+                    <a href="#experience" class="inline-flex items-center gap-2 font-semibold text-primary hover:underline">
+                        <i class="fas fa-certificate"></i> <span data-i18n="elmalkey_cert_link">Built at PayBand Solutions — see my internship certificate below</span>
+                    </a>
                 </p>
 
                 <div class="grid md:grid-cols-2 gap-6 pt-4 border-t border-black/5 dark:border-white/5">
@@ -390,6 +395,52 @@
                 </div>
             </div>
 
+
+            <!-- Project 2: Crocky -->
+            <div class="glass glow-card rounded-3xl p-8 md:p-12 mb-12 shadow-2xl border border-black/5 dark:border-white/5">
+                <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-6 mb-8 border-b border-black/10 dark:border-white/10 pb-6">
+                    <div class="flex items-center gap-5">
+                        <img src="crocky-logo.jpg" alt="Crocky app logo" class="w-20 h-20 md:w-24 md:h-24 rounded-2xl object-cover shadow-lg shrink-0" loading="lazy">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+                                <i class="fas fa-graduation-cap"></i> <span data-i18n="crocky_badge">Graduation Project · E-Commerce App</span>
+                            </div>
+                            <h3 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Crocky — Clothing &amp; General Store App</h3>
+                        </div>
+                    </div>
+                    <a href="https://github.com/George838-arch/Graduation_project_instant" target="_blank" rel="noopener" class="bg-gray-200 dark:bg-cardDark text-gray-900 dark:text-white border border-black/10 dark:border-white/10 px-5 py-2.5 rounded-lg font-bold transition-all hover:bg-gray-300 dark:hover:bg-white/5 flex items-center gap-2 text-sm shrink-0">
+                        <i class="fab fa-github"></i> <span data-i18n="crocky_github">View on GitHub</span>
+                    </a>
+                </div>
+
+                <p class="text-textMuted text-lg leading-relaxed mb-8" data-i18n="crocky_desc_full">
+                    A clothing &amp; general store app for my graduation project, backed by a real Supabase backend — catalog, cart, addresses, checkout and orders are read from and written to the database (delivery-only, cash on delivery). No bundled/mock catalog: every list comes from Supabase, and a failed request shows the real error instead of sample data.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 pt-4 border-t border-black/5 dark:border-white/5">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-900 dark:text-white uppercase tracking-wider mb-3" data-i18n="crocky_flow_head">Key Implemented Features</h4>
+                        <ul class="space-y-2 text-sm text-textMuted">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i> <span data-i18n="cf1">Splash, onboarding &amp; auth (login, signup, forgot password)</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i> <span data-i18n="cf2">Categories, product list &amp; details, search — from Supabase</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i> <span data-i18n="cf3">Cart, addresses, checkout &amp; order confirmation</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-orange-500"></i> <span data-i18n="cf4">Orders with details/timeline &amp; profile management</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-900 dark:text-white uppercase tracking-wider mb-3" data-i18n="crocky_tech_head">Tech Applied</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-orange-500/10 text-orange-600 dark:text-orange-400 text-xs font-mono rounded">Flutter</span>
+                            <span class="px-2.5 py-1 bg-orange-500/10 text-orange-600 dark:text-orange-400 text-xs font-mono rounded">Dart</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Supabase</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Named Routes</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">StatefulWidget + setState</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Material 3 Dark Theme</span>
+                        </div>
+                        <p class="text-xs text-textMuted mt-4" data-i18n="crocky_note">Verified with <span class="font-mono">flutter analyze</span> (0 issues) and widget tests for catalog/cart totals, validators, routing and small-screen layout.</p>
+                    </div>
+                </div>
+            </div>
 
             <!-- Other Projects Grid -->
             <div class="mt-16">
@@ -452,7 +503,9 @@
                     
                     <div class="w-full max-w-3xl relative rounded-xl overflow-hidden shadow-2xl border border-gray-300 dark:border-gray-700 bg-white p-2">
                         <!-- Direct photo of the certificate -->
-                        <img src="certificate.jpg" onerror="this.src='certificate.webp'" alt="PayBand Internship Certificate" class="w-full h-auto object-contain rounded-lg hover:scale-105 transition-transform duration-700">
+                        <a href="certificate.pdf" target="_blank" rel="noopener" title="Open certificate PDF">
+                            <img src="certificate.jpg" alt="PayBand Internship Certificate — George Medhat, Flutter Developer Intern, July–August 2026, signed by Mina Amgad, Co-Founder & CEO" loading="lazy" class="w-full h-auto object-contain rounded-lg hover:scale-105 transition-transform duration-700">
+                        </a>
                     </div>
                 </div>
             </div>
@@ -601,6 +654,8 @@
                 take_badge: "Personal Project · Focus on Craft & Architecture", take_desc_full: "Focused on UI craft and state architecture: glassmorphism cards, animated quantity steppers, frame-synced auto-scrolling product rows, staggered entrance animations, Cubit-based state management with loading/error states, GoRouter with custom transitions.",
                 take_highlights: "Architectural Highlights", t1: "Glassmorphism & Staggered Animations", t2: "Animated Quantity Steppers & Auto-scroll Rows", t3: "Cubit State Management (Loading/Error)", t4: "GoRouter with Custom Page Transitions", take_tech_head: "Tech Applied",
                 other_projects: "More Projects", proj_bmi: "Built an interactive Body Mass Index calculator featuring a modern, dark-themed UI and dynamic health feedback.", proj_lib: "Console system utilizing OOP, Doubly Linked List from scratch, file-based storage, and Role-Based Access Control.", proj_n8n: "Automated order form workflows and daily email reports using n8n, data validation logic, and email notifications.",
+                elmalkey_cert_link: "Built at PayBand Solutions — see my internship certificate below",
+                crocky_badge: "Graduation Project · E-Commerce App", crocky_github: "View on GitHub", crocky_desc_full: "A clothing & general store app for my graduation project, backed by a real Supabase backend — catalog, cart, addresses, checkout and orders are read from and written to the database (delivery-only, cash on delivery). No bundled/mock catalog: every list comes from Supabase, and a failed request shows the real error instead of sample data.", crocky_flow_head: "Key Implemented Features", cf1: "Splash, onboarding & auth (login, signup, forgot password)", cf2: "Categories, product list & details, search — from Supabase", cf3: "Cart, addresses, checkout & order confirmation", cf4: "Orders with details/timeline & profile management", crocky_tech_head: "Tech Applied", crocky_note: "Verified with flutter analyze (0 issues) and widget tests for catalog/cart totals, validators, routing and small-screen layout.",
                 intern_title: "Experience & Internship", intern_role: "Flutter Developer Intern — PayBand Solutions", intern_date: "Jul – Aug 2026", intern_desc_full: "Joined a dedicated Flutter team building El Malkey. Implemented UI screens from Figma, integrated backend REST APIs, built authentication/OTP flow, profile and order-history features, and localization. Collaborated via Git/GitHub with backend and design teams.", intern_cert: "Official Internship Certificate",
                 services_title: "Services I Offer", services_subtitle: "How I can help bring your digital ideas and workflows to life.",
                 s1_title: "Mobile App Development", s1_desc: "Turning an idea or design into a clean, functional, production-ready Flutter app.",
@@ -635,6 +690,8 @@
                 take_badge: "مشروع شخصي · تركيز على الواجهة والبنية", take_desc_full: "تركز على إتقان الواجهة وبنية الحالة: كروت زجاجية، عدادات كمية متحركة، صفوف منتجات متزامنة التمرير، أنيميشن دخول متدرج، وإدارة حالة Cubit مع حالات التحميل والخطأ.",
                 take_highlights: "أبرز النقاط المعمارية", t1: "تصميم زجاجي وأنيميشن متدرج", t2: "عدادات متحركة والتمرير التلقائي", t3: "إدارة حالة Cubit (حالات التحميل والخطأ)", t4: "GoRouter مع انتقالات صفحات مخصصة", take_tech_head: "التقنيات المستخدمة",
                 other_projects: "مشاريع أخرى", proj_bmi: "حاسبة مؤشر كتلة الجسم تفاعلية بواجهة حديثة وداكنة وتغذية راجعة فورية.", proj_lib: "نظام كونسول يعتمد على OOP، القوائم المزدوجة المحصورة، وتخزين الملفات وإدارة الصلاحيات.", proj_n8n: "تدفقات عمل آلية لإرسال الطلبات والتقارير اليومية عبر n8n وجوجل شيتس.",
+                elmalkey_cert_link: "تم بناؤه في PayBand Solutions — شاهد شهادة التدريب بالأسفل",
+                crocky_badge: "مشروع تخرج · تطبيق تجارة إلكترونية", crocky_github: "عرض على GitHub", crocky_desc_full: "تطبيق متجر ملابس ومنتجات عامة لمشروع تخرجي، مدعوم بقاعدة بيانات Supabase حقيقية — الكتالوج والسلة والعناوين وإتمام الطلب والطلبات تُقرأ وتُكتب من قاعدة البيانات (توصيل فقط، الدفع عند الاستلام). بدون أي بيانات تجريبية: كل القوائم تأتي من Supabase، وعند فشل أي طلب يظهر الخطأ الحقيقي.", crocky_flow_head: "أبرز الميزات المنفذة", cf1: "شاشة البداية والتعريف والمصادقة (تسجيل الدخول وإنشاء حساب واستعادة كلمة المرور)", cf2: "الأقسام وقائمة المنتجات والتفاصيل والبحث — من Supabase", cf3: "السلة والعناوين وإتمام الطلب وتأكيده", cf4: "الطلبات مع التفاصيل والتتبع وإدارة الملف الشخصي", crocky_tech_head: "التقنيات المستخدمة", crocky_note: "تم التحقق بـ flutter analyze (بدون أخطاء) واختبارات للكتالوج ومجموع السلة والمصادقة والتوجيه والتخطيط على الشاشات الصغيرة.",
                 intern_title: "الخبرة والتدريب المهني", intern_role: "متدرب مطور فلاتر — PayBand Solutions", intern_date: "يوليو – أغسطس ٢٠٢٦", intern_desc_full: "انضممت إلى فريق فلاتر متخصص لبناء تطبيق المالكي. نفذت شاشات الواجهة من Figma، ودمجت REST APIs، وبنيت نظام المصادقة و OTP والملف الشخصي والترجمة.", intern_cert: "شهادة التدريب الرسمية",
                 services_title: "الخدمات التي أقدمها", services_subtitle: "كيف يمكنني المساعدة في تحويل أفكارك وسير عملك إلى واقع.",
                 s1_title: "تطوير تطبيقات الموبايل", s1_desc: "تحويل الفكرة أو التصميم إلى تطبيق فلاتر نظيف وعامل وجاهز للانطلاق.",
