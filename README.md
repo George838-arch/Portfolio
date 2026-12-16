@@ -62,6 +62,16 @@ profile. No mock catalog — live data from Supabase, errors surface instead of 
 * Repository: <https://github.com/George838-arch/Graduation_project_instant>
 * Verified with `flutter analyze` (0 issues) and widget tests
 
+### ClinicFlow AI — Dental Clinic Booking, RAG & Follow-Up
+
+DEPI (Digital Egypt Pioneers Initiative) graduation project, AI Automation major.
+Autonomous Arabic-first WhatsApp workflow for a dental clinic: 8 modular n8n
+workflows (M01–M07 + Error), Gemini RAG with citations, Google Sheets (6 tabs) +
+real-time Google Calendar, Gmail confirmations/reminders, Telegram escalation.
+22 doctors across 9 specialties, zero double-bookings by design.
+
+* **Live demo:** https://clinic-booking-patient-followup.vercel.app
+
 ### BMI Calculator
 
 Flutter application implementing BMI calculation with a modern user interface.

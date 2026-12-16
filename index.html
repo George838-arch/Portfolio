@@ -448,6 +448,53 @@
                 </div>
             </div>
 
+            <!-- Project 3: ClinicFlow AI -->
+            <div class="glass glow-card rounded-3xl p-8 md:p-12 mb-12 shadow-2xl border border-black/5 dark:border-white/5">
+                <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-6 mb-8 border-b border-black/10 dark:border-white/10 pb-6">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 bg-teal-500/10 text-teal-600 dark:text-teal-400 border border-teal-500/20 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+                            <i class="fas fa-robot"></i> <span data-i18n="clinic_badge">DEPI Graduation Project · AI Automation</span>
+                        </div>
+                        <h3 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">ClinicFlow AI — Dental Clinic Booking, RAG &amp; Follow-Up</h3>
+                    </div>
+                    <a href="https://clinic-booking-patient-followup.vercel.app" target="_blank" rel="noopener" class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2.5 rounded-lg font-bold transition-all flex items-center gap-2 text-sm shrink-0 shadow-lg shadow-teal-600/20">
+                        <i class="fas fa-play"></i> <span data-i18n="clinic_demo">Live Demo</span>
+                    </a>
+                </div>
+
+                <p class="text-textMuted text-lg leading-relaxed mb-4" data-i18n="clinic_desc_full">
+                    An autonomous, Arabic-first AI workflow for Dental Care Clinical (Cairo) that turns chaotic WhatsApp reception chats into zero-double-booking appointments — powered by n8n, Gemini RAG, Google Sheets and real-time Google Calendar, with automated pre-visit reminders and Telegram escalation guardrails. Patients book, cancel, reschedule or ask pricing questions in natural Arabic, and every confirmed action syncs Sheets, Calendar and Gmail in real time.
+                </p>
+                <p class="mb-8 text-sm font-mono text-teal-600 dark:text-teal-400">8 modular workflows (M01–M07 + Error) · 22 doctors, 9 specialties · 6 Google Sheet tabs · 24h / 2h reminders</p>
+
+                <div class="grid md:grid-cols-2 gap-6 pt-4 border-t border-black/5 dark:border-white/5">
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-900 dark:text-white uppercase tracking-wider mb-3" data-i18n="clinic_flow_head">How the System Works</h4>
+                        <ul class="space-y-2 text-sm text-textMuted">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-teal-500"></i> <span data-i18n="clf1">AI intake (M01) classifies 6 fixed patient intents into strict JSON — no free-form replies, no booking yet</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-teal-500"></i> <span data-i18n="clf2">Identity, availability &amp; booking (M02–M04) validate the patient and re-check Google Calendar before confirming — zero double-bookings</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-teal-500"></i> <span data-i18n="clf3">Grounded RAG FAQ (M06): Gemini Vector Store answers only from approved clinic PDFs, with citations — and abstains when evidence is missing</span></li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-teal-500"></i> <span data-i18n="clf4">Reminders &amp; escalation (M07–M08): deduplicated 24h/2h reminders via Gmail, failures and urgent symptoms escalate to receptionists on Telegram</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm text-gray-900 dark:text-white uppercase tracking-wider mb-3" data-i18n="clinic_tech_head">Tech Applied</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-teal-500/10 text-teal-600 dark:text-teal-400 text-xs font-mono rounded">n8n Workflows</span>
+                            <span class="px-2.5 py-1 bg-teal-500/10 text-teal-600 dark:text-teal-400 text-xs font-mono rounded">Gemini LLM + RAG</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Google Sheets + Apps Script</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Google Calendar API</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">Gmail / Telegram APIs</span>
+                            <span class="px-2.5 py-1 bg-black/5 dark:bg-white/5 text-gray-700 dark:text-gray-300 text-xs font-mono rounded">WhatsApp Chat Simulator</span>
+                        </div>
+                        <p class="text-xs text-textMuted mt-4" data-i18n="clinic_note">Key principle: AI handles language understanding and grounded retrieval only — every booking, validation and calendar write is deterministic code, so the bot can never invent a price, a slot, or medical advice.</p>
+                        <a href="https://clinic-booking-patient-followup.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-teal-600 dark:text-teal-400 hover:underline mt-4">
+                            <i class="fas fa-external-link-alt"></i> <span data-i18n="clinic_demo2">Try the live interactive demo &amp; WhatsApp simulator</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
             <!-- Other Projects Grid -->
             <div class="mt-16">
                 <h3 class="text-2xl font-bold mb-8 flex items-center gap-3 text-gray-900 dark:text-white">
@@ -662,6 +709,7 @@
                 take_badge: "Personal Project · Focus on Craft & Architecture", take_desc_full: "Focused on UI craft and state architecture: glassmorphism cards, animated quantity steppers, frame-synced auto-scrolling product rows, staggered entrance animations, Cubit-based state management with loading/error states, GoRouter with custom transitions.",
                 take_highlights: "Architectural Highlights", t1: "Glassmorphism & Staggered Animations", t2: "Animated Quantity Steppers & Auto-scroll Rows", t3: "Cubit State Management (Loading/Error)", t4: "GoRouter with Custom Page Transitions", take_tech_head: "Tech Applied",
                 other_projects: "More Projects", proj_bmi: "Built an interactive Body Mass Index calculator featuring a modern, dark-themed UI and dynamic health feedback.", proj_lib: "Console system utilizing OOP, Doubly Linked List from scratch, file-based storage, and Role-Based Access Control.", proj_n8n: "Automated order form workflows and daily email reports using n8n, data validation logic, and email notifications.",
+                clinic_badge: "DEPI Graduation Project · AI Automation", clinic_demo: "Live Demo", clinic_demo2: "Try the live interactive demo & WhatsApp simulator", clinic_desc_full: "An autonomous, Arabic-first AI workflow for Dental Care Clinical (Cairo) that turns chaotic WhatsApp reception chats into zero-double-booking appointments — powered by n8n, Gemini RAG, Google Sheets and real-time Google Calendar, with automated pre-visit reminders and Telegram escalation guardrails. Patients book, cancel, reschedule or ask pricing questions in natural Arabic, and every confirmed action syncs Sheets, Calendar and Gmail in real time.", clinic_flow_head: "How the System Works", clf1: "AI intake (M01) classifies 6 fixed patient intents into strict JSON — no free-form replies, no booking yet", clf2: "Identity, availability & booking (M02–M04) validate the patient and re-check Google Calendar before confirming — zero double-bookings", clf3: "Grounded RAG FAQ (M06): Gemini Vector Store answers only from approved clinic PDFs, with citations — and abstains when evidence is missing", clf4: "Reminders & escalation (M07–M08): deduplicated 24h/2h reminders via Gmail, failures and urgent symptoms escalate to receptionists on Telegram", clinic_tech_head: "Tech Applied", clinic_note: "Key principle: AI handles language understanding and grounded retrieval only — every booking, validation and calendar write is deterministic code, so the bot can never invent a price, a slot, or medical advice.",
                 elmalkey_cert_link: "Built at PayBand Solutions — see my internship certificate below",
                 crocky_badge: "Graduation Project · E-Commerce App", crocky_github: "View on GitHub", crocky_desc_full: "A clothing & general store app for my graduation project, backed by a real Supabase backend — catalog, cart, addresses, checkout and orders are read from and written to the database (delivery-only, cash on delivery). No bundled/mock catalog: every list comes from Supabase, and a failed request shows the real error instead of sample data.", crocky_flow_head: "Key Implemented Features", cf1: "Splash, onboarding & auth (login, signup, forgot password)", cf2: "Categories, product list & details, search — from Supabase", cf3: "Cart, addresses, checkout & order confirmation", cf4: "Orders with details/timeline & profile management", crocky_tech_head: "Tech Applied", crocky_note: "Verified with flutter analyze (0 issues) and widget tests for catalog/cart totals, validators, routing and small-screen layout.",
                 intern_title: "Experience & Internship", intern_role: "Flutter Developer Intern — PayBand Solutions", intern_date: "Jul – Aug 2026", intern_desc_full: "Joined a dedicated Flutter team building El Malkey. Implemented UI screens from Figma, integrated backend REST APIs, built authentication/OTP flow, profile and order-history features, and localization. Collaborated via Git/GitHub with backend and design teams.", intern_cert: "Official Internship Certificate",
@@ -700,6 +748,7 @@
                 take_badge: "مشروع شخصي · تركيز على الواجهة والبنية", take_desc_full: "تركز على إتقان الواجهة وبنية الحالة: كروت زجاجية، عدادات كمية متحركة، صفوف منتجات متزامنة التمرير، أنيميشن دخول متدرج، وإدارة حالة Cubit مع حالات التحميل والخطأ.",
                 take_highlights: "أبرز النقاط المعمارية", t1: "تصميم زجاجي وأنيميشن متدرج", t2: "عدادات متحركة والتمرير التلقائي", t3: "إدارة حالة Cubit (حالات التحميل والخطأ)", t4: "GoRouter مع انتقالات صفحات مخصصة", take_tech_head: "التقنيات المستخدمة",
                 other_projects: "مشاريع أخرى", proj_bmi: "حاسبة مؤشر كتلة الجسم تفاعلية بواجهة حديثة وداكنة وتغذية راجعة فورية.", proj_lib: "نظام كونسول يعتمد على OOP، القوائم المزدوجة المحصورة، وتخزين الملفات وإدارة الصلاحيات.", proj_n8n: "تدفقات عمل آلية لإرسال الطلبات والتقارير اليومية عبر n8n وجوجل شيتس.",
+                clinic_badge: "مشروع تخرج DEPI · أتمتة الذكاء الاصطناعي", clinic_demo: "تجربة مباشرة", clinic_demo2: "جرّب العرض التفاعلي ومحاكي واتساب المباشر", clinic_desc_full: "نظام أتمتة ذكاء اصطناعي ذاتي بالعربية أولاً لعيادة Dental Care Clinical بالقاهرة، يحوّل محادثات واتساب الفوضوية إلى مواعيد بدون أي حجز مزدوج — مدعوم بـ n8n وGemini RAG وGoogle Sheets وGoogle Calendar في الوقت الفعلي، مع تذكيرات آلية قبل الزيارة وتصعيد عبر Telegram. يحجز المرضى أو يلغون أو يعيدون الجدولة أو يسألون عن الأسعار بالعربية الطبيعية، وكل إجراء مؤكد يُزامَن في الشيتس والتقويم والبريد فوراً.", clinic_flow_head: "كيف يعمل النظام", clf1: "استقبال بالذكاء الاصطناعي (M01) يصنّف 6 نوايا ثابتة للمرضى إلى JSON صارم — بدون ردود حرة وبدون حجز بعد", clf2: "الهوية والتوفر والحجز (M02–M04) يتحقق من المريض ويعيد فحص تقويم Google قبل التأكيد — صفر حجز مزدوج", clf3: "أسئلة شائعة بـ RAG مؤسَّس (M06): متجر Gemini يجيب فقط من ملفات العيادة المعتمدة مع الاستشهادات — ويمتنع عند غياب الدليل", clf4: "التذكيرات والتصعيد (M07–M08): تذكيرات 24 ساعة وساعتين بدون تكرار عبر Gmail، والأعطال والأعراض العاجلة تُصعَّد للاستقبال عبر Telegram", clinic_tech_head: "التقنيات المستخدمة", clinic_note: "المبدأ الأساسي: الذكاء الاصطناعي مسؤول فقط عن فهم اللغة والاسترجاع المؤسَّس — وכל حجز أو تحقق أو كتابة في التقويم تتم بكود حتمي، فلا يمكن للبوت اختراع سعر أو موعد أو نصيحة طبية.",
                 elmalkey_cert_link: "تم بناؤه في PayBand Solutions — شاهد شهادة التدريب بالأسفل",
                 crocky_badge: "مشروع تخرج · تطبيق تجارة إلكترونية", crocky_github: "عرض على GitHub", crocky_desc_full: "تطبيق متجر ملابس ومنتجات عامة لمشروع تخرجي، مدعوم بقاعدة بيانات Supabase حقيقية — الكتالوج والسلة والعناوين وإتمام الطلب والطلبات تُقرأ وتُكتب من قاعدة البيانات (توصيل فقط، الدفع عند الاستلام). بدون أي بيانات تجريبية: كل القوائم تأتي من Supabase، وعند فشل أي طلب يظهر الخطأ الحقيقي.", crocky_flow_head: "أبرز الميزات المنفذة", cf1: "شاشة البداية والتعريف والمصادقة (تسجيل الدخول وإنشاء حساب واستعادة كلمة المرور)", cf2: "الأقسام وقائمة المنتجات والتفاصيل والبحث — من Supabase", cf3: "السلة والعناوين وإتمام الطلب وتأكيده", cf4: "الطلبات مع التفاصيل والتتبع وإدارة الملف الشخصي", crocky_tech_head: "التقنيات المستخدمة", crocky_note: "تم التحقق بـ flutter analyze (بدون أخطاء) واختبارات للكتالوج ومجموع السلة والمصادقة والتوجيه والتخطيط على الشاشات الصغيرة.",
                 intern_title: "الخبرة والتدريب المهني", intern_role: "متدرب مطور فلاتر — PayBand Solutions", intern_date: "يوليو – أغسطس ٢٠٢٦", intern_desc_full: "انضممت إلى فريق فلاتر متخصص لبناء تطبيق المالكي. نفذت شاشات الواجهة من Figma، ودمجت REST APIs، وبنيت نظام المصادقة و OTP والملف الشخصي والترجمة.", intern_cert: "شهادة التدريب الرسمية",
